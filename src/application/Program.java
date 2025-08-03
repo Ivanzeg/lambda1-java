@@ -1,8 +1,6 @@
 package application;
-
 import java.util.ArrayList;
 import java.util.List;
-
 import entities.Product;
 
 public class Program {

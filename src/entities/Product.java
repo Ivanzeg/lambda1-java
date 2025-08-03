@@ -33,4 +33,8 @@ public class Product {
 	public String toString() {
 		return "Product [name=" + name + ", price=" + price + "]";
 	}
+	public int compareTo(Product p) {
+		return name.toUpperCAse().compareTo(p.getName().toUpperCase());
+	}
+
 }
